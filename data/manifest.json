@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2026-04-23T22:04:59.406Z",
+  "voice": {
+    "title": "DK Soft",
+    "id": "aca099a01eda436b8004e229e7eb9d79"
+  },
+  "phrases": [
+    {
+      "id": "001-soft-hi-there-how-are-you",
+      "text": "[soft]Hi there. How are you?",
+      "file": "../audio/001-soft-hi-there-how-are-you.mp3"
+    },
+    {
+      "id": "002-soft-i-m-doing-well",
+      "text": "[soft]I'm doing well.",
+      "file": "../audio/002-soft-i-m-doing-well.mp3"
+    },
+    {
+      "id": "003-soft-thank-you-for-asking",
+      "text": "[soft]Thank you for asking.",
+      "file": "../audio/003-soft-thank-you-for-asking.mp3"
+    },
+    {
+      "id": "004-soft-my-name-is-angelica",
+      "text": "[soft]My name is Angelica",
+      "file": "../audio/004-soft-my-name-is-angelica.mp3"
+    },
+    {
+      "id": "005-soft-what-is-yours",
+      "text": "[soft]what is yours?",
+      "file": "../audio/005-soft-what-is-yours.mp3"
+    },
+    {
+      "id": "006-soft-i-m-25-years-old",
+      "text": "[soft]I'm 25 years old.",
+      "file": "../audio/006-soft-i-m-25-years-old.mp3"
+    },
+    {
+      "id": "007-soft-how-about-you",
+      "text": "[soft]How about you?",
+      "file": "../audio/007-soft-how-about-you.mp3"
+    },
+    {
+      "id": "008-soft-hmm-thank-you",
+      "text": "[soft]Hmm thank you.",
+      "file": "../audio/008-soft-hmm-thank-you.mp3"
+    },
+    {
+      "id": "009-soft-chuckling-you-are-so-nice",
+      "text": "[soft][chuckling]You are so nice.",
+      "file": "../audio/009-soft-chuckling-you-are-so-nice.mp3"
+    },
+    {
+      "id": "010-soft-you-must-be-handsome",
+      "text": "[soft]You must be handsome.",
+      "file": "../audio/010-soft-you-must-be-handsome.mp3"
+    },
+    {
+      "id": "011-soft-i-like-you-too",
+      "text": "[soft]I like you too",
+      "file": "../audio/011-soft-i-like-you-too.mp3"
+    },
+    {
+      "id": "012-soft-you-are-a-good-boy",
+      "text": "[soft]You are a good boy",
+      "file": "../audio/012-soft-you-are-a-good-boy.mp3"
+    },
+    {
+      "id": "013-soft-chuckling-ok-dear",
+      "text": "[soft][chuckling]OK dear.",
+      "file": "../audio/013-soft-chuckling-ok-dear.mp3"
+    },
+    {
+      "id": "014-soft-moaning-you-are-so-generous",
+      "text": "[soft][moaning]You are so generous",
+      "file": "../audio/014-soft-moaning-you-are-so-generous.mp3"
+    },
+    {
+      "id": "015-soft-you-are-the-best",
+      "text": "[soft]You are the best",
+      "file": "../audio/015-soft-you-are-the-best.mp3"
+    },
+    {
+      "id": "016-soft-i-don-t-understand",
+      "text": "[soft]I don't understand.",
+      "file": "../audio/016-soft-i-don-t-understand.mp3"
+    },
+    {
+      "id": "017-soft-that-s-not-on-my-menu-my-dear",
+      "text": "[soft]That's not on my menu, my dear",
+      "file": "../audio/017-soft-that-s-not-on-my-menu-my-dear.mp3"
+    },
+    {
+      "id": "018-soft-sorry-i-don-t-do-that-my-dear",
+      "text": "[soft]Sorry I don't do that, my dear.",
+      "file": "../audio/018-soft-sorry-i-don-t-do-that-my-dear.mp3"
+    }
+  ]
+}

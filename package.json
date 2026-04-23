@@ -1,0 +1,10 @@
+{
+  "name": "fish-audio-qa",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node ./scripts/build-public.mjs",
+    "generate": "node ./scripts/generate-tts.mjs",
+    "serve": "node ./scripts/serve.mjs"
+  }
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Fish Audio Phrase QA</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">Voice Reply Console</p>
+      <h1>Speak a question. Get the closest saved answer.</h1>
+      <p class="subcopy">
+        This page listens on supported mobile browsers, matches your transcript against the phrase library,
+        then plays the pre-generated Fish Audio clip voiced with <strong>DK Soft</strong>.
+      </p>
+    </header>
+
+    <main class="grid">
+      <section class="card control-card">
+        <div class="button-row">
+          <button id="listenButton" class="primary-button" type="button">Start Listening</button>
+          <button id="stopButton" class="ghost-button" type="button" disabled>Stop</button>
+        </div>
+
+        <label class="input-label" for="manualInput">Transcript or manual question</label>
+        <textarea id="manualInput" rows="4" placeholder="Speak into the mic, or type here as a fallback."></textarea>
+
+        <div class="button-row compact">
+          <button id="matchButton" class="secondary-button" type="button">Find Best Answer</button>
+          <button id="playButton" class="ghost-button" type="button" disabled>Play Match</button>
+        </div>
+
+        <p id="status" class="status">Loading phrase library…</p>
+      </section>
+
+      <section class="card result-card">
+        <div class="result-header">
+          <p class="section-label">Best Match</p>
+          <p id="scorePill" class="score-pill">No match yet</p>
+        </div>
+        <h2 id="matchedPhrase">Waiting for input</h2>
+        <p id="matchedReason" class="matched-reason">The app will rank the most likely answer from your saved phrase list.</p>
+        <audio id="player" controls preload="none"></audio>
+      </section>
+
+      <section class="card library-card">
+        <div class="result-header">
+          <p class="section-label">Phrase Library</p>
+          <p id="libraryCount" class="library-count">0 loaded</p>
+        </div>
+        <ul id="phraseList" class="phrase-list"></ul>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
